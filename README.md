@@ -33,7 +33,13 @@ Nếu bạn sử dụng Netlify, bạn có 2 cách phổ biến để deploy:
 ## 4. Quản lý source code (Git & GitHub)
 Để cập nhật tính năng mới lên GitHub sau này (đồng thời kích hoạt luôn Netlify tự build lại dự án), bạn mở Terminal và chạy lần lượt 3 lệnh sau:
 ```bash
+git config --global user.name <name>
+git config --global user.email <mail>
+git init
 git add .
-git commit -m "Mô tả ngắn gọn code vừa thêm/sửa"
-git push
+git commit -m "<commit message>"
+git branch -M main
+git remote add origin <url>
+git remote -v
+git push -u origin main
 ```
