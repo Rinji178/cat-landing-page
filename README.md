@@ -29,3 +29,11 @@ Nếu bạn sử dụng Netlify, bạn có 2 cách phổ biến để deploy:
     - Build command: `npm run build`
     - Publish directory: `dist`
     - Bấm "Deploy site". Mỗi khi bạn push code mới lên GitHub, Netlify sẽ tự động build và deploy lại.
+
+## 4. Quản lý source code (Git & GitHub)
+Để cập nhật tính năng mới lên GitHub sau này (đồng thời kích hoạt luôn Netlify tự build lại dự án), bạn mở Terminal và chạy lần lượt 3 lệnh sau:
+```bash
+git add .
+git commit -m "Mô tả ngắn gọn code vừa thêm/sửa"
+git push
+```
